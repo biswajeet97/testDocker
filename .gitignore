@@ -1,0 +1,20 @@
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Node dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Java build output
+target/
+**/target/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
